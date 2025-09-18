@@ -143,6 +143,12 @@ export default function ProductForm() {
       label: "Add Category",
       onClick: navigateToAddCategory,
       highlight: true
+    },
+    {
+      icon: DollarSign,
+      label: "Display Payments",
+      onClick: () => navigate("/display-payments"),
+      highlight: false
     }
   ]
 

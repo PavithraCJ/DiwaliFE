@@ -123,7 +123,10 @@ const ProductList = () => {
               <span className="mr-2">🛒</span>
               <span className="font-semibold">NET TOTAL: ₹ {totalAmount.toFixed(2)}</span>
             </div>
-            <button className="border border-white px-4 py-2 rounded hover:bg-green-700 transition">
+            <button
+              className="border border-white px-4 py-2 rounded hover:bg-green-700 transition"
+              onClick={() => navigate('/payment-confirmation')}
+            >
               PAYMENT CONFIRMATION
             </button>
             <button className="border border-white px-4 py-2 rounded hover:bg-green-700 transition">

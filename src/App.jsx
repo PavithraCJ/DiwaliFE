@@ -7,6 +7,8 @@ import ProtectedRoute from './components/ProtectedRoutes' // Import the Protecte
 import AddCategory from './components/AddCategory'
 import CategoryList from './components/CategoryList'
 import AddToCart from './components/AddToCart';
+import PaymentConfirmation from './components/PaymentConfirmation';
+import DisplayPayments from './components/DisplayPayments';
 
 export default function App() {
   return (
@@ -14,7 +16,9 @@ export default function App() {
       <Routes>
         {/* Public route - anyone can access */}
         <Route path='/' element={<ProductList/>}/>
-        <Route path='/add-to-cart' element={<AddToCart />} />
+  <Route path='/add-to-cart' element={<AddToCart />} />
+  <Route path='/payment-confirmation' element={<PaymentConfirmation />} />
+  <Route path='/display-payments' element={<DisplayPayments />} />
         {/* Protected route - only authenticated users can access */}
         <Route 
           path='/add' 

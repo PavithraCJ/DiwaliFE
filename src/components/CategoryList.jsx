@@ -129,7 +129,13 @@ const CategoryList = () => {
       label: "Add Category",
       onClick: navigateToAddCategory,
       highlight: true
-    }
+    },
+      {
+              icon: DollarSign,
+              label: "Display Payments",
+              onClick: () => navigate("/display-payments"),
+              active: true
+            }
   ]
 
   const formatDate = (dateString) => {
@@ -143,7 +149,7 @@ const CategoryList = () => {
 
 
   return (
-    <div className="min-h-screen bg-gray-50 flex">
+    <div className="min-h-screen w-screen bg-gray-50 flex">
       {/* Sidebar */}
       <div className={`fixed inset-y-0 left-0 z-50 w-64 bg-white shadow-lg transform ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'} transition-transform duration-300 ease-in-out lg:translate-x-0 lg:static lg:inset-0`}>
         <div className="flex items-center justify-between h-16 px-6 border-b border-gray-200">
@@ -199,8 +205,8 @@ const CategoryList = () => {
         />
       )}
 
-      {/* Main Content */}
-      <div className="flex-1 flex flex-col lg:ml-0">
+  {/* Main Content */}
+  <div className="flex-1 flex flex-col lg:ml-0 w-full">
         {/* Mobile Header */}
         <div className="lg:hidden flex items-center justify-between h-16 px-4 bg-white shadow-sm border-b border-gray-200">
           <button
